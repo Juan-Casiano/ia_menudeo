@@ -1,0 +1,6 @@
+# Desactivamos el motor de Rewrite para que no estorbe
+RewriteEngine Off
+
+# LA SOLUCIÓN DEFINITIVA:
+# "Si no existe lo que piden, abre index.php"
+FallbackResource /ia_menudeo/public/index.php
