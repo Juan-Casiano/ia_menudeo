@@ -42,7 +42,7 @@
             </div>
 
             <div class="d-grid gap-2">
-                <button type="submit" class="btn btn-success">Registrarme y recibir $50.00</button>
+                <button type="submit" class="btn btn-success">comenzar mi prueba gratis</button>
             </div>
         </form>
 
